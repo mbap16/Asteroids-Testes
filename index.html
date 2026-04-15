@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asteroids Arcade | Espaço Sombrio</title>
+    <meta name="description" content="Um clássico shooter espacial arcade em estilo wireframe. Destrua asteroides e sobreviva!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div class="stat">PONTUAR: <span id="score">0000</span></div>
+            <div class="stat">VIDAS: <span id="lives">3</span></div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Tela Inicial -->
+        <div id="start-screen">
+            <h1>ASTEROIDS</h1>
+            <div class="instructions">
+                <p><strong>W / &uparrow;</strong> : ACELERAR</p>
+                <p><strong>A-D / &leftarrow;&rightarrow;</strong> : ROTACIONAR</p>
+                <p><strong>CLIQUE DIREITO</strong> : ATIRAR</p>
+            </div>
+            <button id="start-btn">INICIAR JOGO</button>
+        </div>
+
+        <div id="msg" class="hidden">GAME OVER<br><small>Clique para Reiniciar</small></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
